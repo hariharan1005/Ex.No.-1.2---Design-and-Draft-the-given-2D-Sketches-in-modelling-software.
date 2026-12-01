@@ -36,7 +36,8 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- <img width="1024" height="714" alt="saran exp 1 2 edm" src="https://github.com/user-attachments/assets/0f142367-b06c-4942-8279-38ea4378866f" />
+ <img width="512" height="357" alt="WhatsApp Image 2026-12-01 at 10 34 14 AM" src="https://github.com/user-attachments/assets/fa8cca66-1c48-46ca-929e-9a46bf0c79c6" />
+
 
 
  
