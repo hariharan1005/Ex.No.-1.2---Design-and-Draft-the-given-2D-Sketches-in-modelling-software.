@@ -36,7 +36,8 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- <img width="512" height="357" alt="EDM EXPERIMENT 2" src="https://github.com/user-attachments/assets/1fa7031c-f0f0-4fd9-9186-45a8be79c1b3" />
+ <img width="1024" height="714" alt="saran exp 1 2 edm" src="https://github.com/user-attachments/assets/0f142367-b06c-4942-8279-38ea4378866f" />
+
 
  
  ## RESULT
